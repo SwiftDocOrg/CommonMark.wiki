@@ -24,6 +24,13 @@ Typealias(context: Optional("ContainerOfInlineElements"), attributes: [], modifi
 
 ## Required Properties
 
+### description
+
+```swift
+var description: String
+```
+
+
 ### children
 
 The block's children.
@@ -33,19 +40,19 @@ var children: [Child]
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ## Required Methods
 
 ### hash(into:)
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 
 
@@ -129,11 +136,4 @@ Removes an inline element from the block's children.
 
 ### Returns
 `true` if successful, otherwise `false`.
-
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
 

@@ -9,7 +9,7 @@ public final class Item: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, [`ListItemConvertible`](ListItemConvertible), `CustomStringConvertible`
+[`Node`](Node), [`ListItemConvertible`](ListItemConvertible), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 

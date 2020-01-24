@@ -19,11 +19,41 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
+[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
 
 ---
 
+## Initializers
+
+### init(children:)
+
+```swift
+public convenience init(children: [Child] = [])
+```
+
+
+### init(_:)
+
+```swift
+public convenience init(_ closure: () -> String)
+```
+
+
+### init(_:)
+
+```swift
+public convenience init(_ builder: () -> BlockConvertible)
+```
+
+
 ## Properties
+
+### cmark_node_type
+
+```swift
+var cmark_node_type: cmark_node_type
+```
+
 
 ### description
 
@@ -38,5 +68,12 @@ var description: String
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

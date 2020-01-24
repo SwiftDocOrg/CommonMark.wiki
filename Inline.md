@@ -3,32 +3,19 @@
 An inline content element.
 
 ```swift
-public protocol Inline: Node
+public protocol Inline
 ```
 
 
 ---
 
-## Inheritance
+## Generically Constrained Members
 
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
+### Required Properties
 
----
-
-## Required Properties
-
-### description
+#### inlineValue
 
 ```swift
-var description: String
-```
-
-
-## Required Methods
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
+var inlineValue: [Inline & Node]
 ```
 

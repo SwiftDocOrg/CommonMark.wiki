@@ -12,14 +12,3 @@ public protocol LeafBlock: Block
 ## Inheritance
 
 [`Block`](Block)
-
----
-
-## Required Properties
-
-### children
-
-```swift
-var children: [Node]
-```
-

@@ -42,16 +42,53 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
+[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
 
 ---
 
-## Properties
+## Initializers
 
-### headerLevel
+### init(level:text:)
 
 ```swift
-var headerLevel: Int
+public convenience init(level: Int, text string: String)
+```
+
+
+### init(level:children:)
+
+```swift
+public convenience init(level: Int, children: [Child] = [])
+```
+
+
+### init(level:_:)
+
+```swift
+public convenience init(level: Int = 1, _ closure: () -> String)
+```
+
+
+### init(level:_:)
+
+```swift
+public convenience init(level: Int = 1, _ builder: () -> InlineConvertible)
+```
+
+
+## Properties
+
+### cmark_node_type
+
+```swift
+var cmark_node_type: cmark_node_type
+```
+
+
+### level
+
+```swift
+var level: Int
 ```
 
 
@@ -68,5 +105,12 @@ var description: String
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

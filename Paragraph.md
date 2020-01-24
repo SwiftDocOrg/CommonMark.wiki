@@ -23,16 +23,60 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29/#thematic-breaks):
 
 ## Inheritance
 
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
+[`Node`](Node), `Hashable`, `CustomStringConvertible`, [`InlineConvertible`](InlineConvertible), `Equatable`
 
 ---
 
+## Initializers
+
+### init(text:replacingNewLinesWithBreaks:)
+
+```swift
+public convenience init(text string: String, replacingNewLinesWithBreaks: Bool = true)
+```
+
+
+### init(children:)
+
+```swift
+public convenience init(children: [Child] = [])
+```
+
+
+### init(_:)
+
+```swift
+public convenience init(_ builder: () -> InlineConvertible)
+```
+
+
+### init(_:)
+
+```swift
+public convenience init(_ closure: () -> String)
+```
+
+
 ## Properties
+
+### cmark_node_type
+
+```swift
+var cmark_node_type: cmark_node_type
+```
+
 
 ### description
 
 ```swift
 var description: String
+```
+
+
+### inlineValue
+
+```swift
+var inlineValue: [Inline & Node]
 ```
 
 
@@ -42,5 +86,12 @@ var description: String
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

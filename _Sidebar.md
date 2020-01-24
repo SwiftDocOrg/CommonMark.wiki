@@ -2,9 +2,9 @@
 <summary>Types</summary>
 
 - [`BlockQuote`](BlockQuote)
-- [`BulletList`](BulletList)
 - [`Code`](Code)
 - [`CodeBlock`](CodeBlock)
+- [`CommonMarkBuilder`](CommonMarkBuilder)
 - [`Document`](Document)
 - [`Document.Error`](Document_Error)
 - [`Document.ParsingOptions`](Document_ParsingOptions)
@@ -12,17 +12,22 @@
 - [`Document.RenderingFormat`](Document_RenderingFormat)
 - [`Document.RenderingOptions`](Document_RenderingOptions)
 - [`Emphasis`](Emphasis)
+- [`Fragment`](Fragment)
 - [`HTML`](HTML)
 - [`HTMLBlock`](HTMLBlock)
 - [`HardLineBreak`](HardLineBreak)
 - [`Heading`](Heading)
 - [`Image`](Image)
 - [`Link`](Link)
-- [`ListItem`](ListItem)
+- [`List`](List)
+- [`List.Delimiter`](List_Delimiter)
+- [`List.Item`](List_Item)
+- [`List.Kind`](List_Kind)
 - [`Node`](Node)
-- [`OrderedList`](OrderedList)
 - [`Paragraph`](Paragraph)
+- [`Section`](Section)
 - [`SoftLineBreak`](SoftLineBreak)
+- [`StringBuilder`](StringBuilder)
 - [`Strong`](Strong)
 - [`Text`](Text)
 - [`ThematicBreak`](ThematicBreak)
@@ -32,11 +37,16 @@
 <summary>Protocols</summary>
 
 - [`Block`](Block)
+- [`BlockConvertible`](BlockConvertible)
 - [`ContainerBlock`](ContainerBlock)
+- [`ContainerOfBlocks`](ContainerOfBlocks)
+- [`ContainerOfInlineElements`](ContainerOfInlineElements)
 - [`Inline`](Inline)
+- [`InlineConvertible`](InlineConvertible)
 - [`LeafBlock`](LeafBlock)
 - [`LineBreak`](LineBreak)
-- [`List`](List)
+- [`Linked`](Linked)
+- [`ListItemConvertible`](ListItemConvertible)
 - [`Literal`](Literal)
 
 </details>
@@ -50,11 +60,5 @@
 <summary>Global Variables</summary>
 
 - [`version`](version)
-
-</details>
-<details open>
-<summary>Global Functions</summary>
-
-- [`==(lhs:rhs:)`](==(lhs:rhs:))
 
 </details>

@@ -3,45 +3,25 @@
 A block structure element.
 
 ```swift
-public protocol Block: Node
+public protocol Block
 ```
 
-
----
-
-## Inheritance
-
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
 
 ---
 
 ## Conforming Types
 
-[`ContainerBlock`](ContainerBlock), [`LeafBlock`](LeafBlock)
+[`ContainerBlock`](ContainerBlock), [`Fragment`](Fragment), [`LeafBlock`](LeafBlock), [`Section`](Section)
 
 ---
 
-## Required Properties
+## Generically Constrained Members
 
-### description
+### Required Properties
 
-```swift
-var description: String
-```
-
-
-### children
+#### blockValue
 
 ```swift
-var children: [Node]
-```
-
-
-## Required Methods
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
+var blockValue: [Block & Node]
 ```
 

@@ -15,23 +15,25 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `CustomStringConvertible`, `Hashable`
+[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
 
 ---
 
-## Properties
+## Initializers
 
-### urlString
+### init(urlString:title:)
 
 ```swift
-var urlString: String?
+public convenience init(urlString: String, title: String? = nil)
 ```
 
 
-### title
+## Properties
+
+### cmark_node_type
 
 ```swift
-var title: String?
+var cmark_node_type: cmark_node_type
 ```
 
 
@@ -48,5 +50,12 @@ var description: String
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

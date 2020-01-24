@@ -3,7 +3,7 @@
 A CommonMark node.
 
 ```swift
-public class Node
+open class Node
 ```
 
 
@@ -11,11 +11,36 @@ public class Node
 
 ## Inheritance
 
-`CustomStringConvertible`, `Hashable`
+`Hashable`, `CustomStringConvertible`, `Equatable`
 
 ---
 
 ## Properties
+
+### cmark_node_type
+
+```swift
+var cmark_node_type: cmark_node_type
+```
+
+
+### cmark_node
+
+A pointer to the underlying `cmark_node` for the node.
+
+```swift
+let cmark_node: OpaquePointer
+```
+
+
+### managed
+
+Whether the underlying `cmark_node` should be freed upon deallocation.
+
+```swift
+var managed: Bool = false
+```
+
 
 ### range
 
@@ -48,5 +73,12 @@ var description: String
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

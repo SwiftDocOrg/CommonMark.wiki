@@ -3,7 +3,7 @@
 A CommonMark document.
 
 ```swift
-public final class Document
+public final class Document: Node
 ```
 
 
@@ -11,7 +11,7 @@ public final class Document
 
 ## Inheritance
 
-`CustomStringConvertible`, `CustomReflectable`
+[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`, `CustomReflectable`
 
 ---
 
@@ -32,7 +32,7 @@ public final class Document
 Creates a document from a CommonMark string.
 
 ```swift
-public init(_ commonmark: String, options: ParsingOptions = []) throws
+public convenience init(_ commonmark: String, options: ParsingOptions = []) throws
 ```
 
   - Parameter commonmark: A CommonMark string.
@@ -43,14 +43,26 @@ public init(_ commonmark: String, options: ParsingOptions = []) throws
 
 
 
-## Properties
-
-### children
-
-The children of the document.
+### init(children:)
 
 ```swift
-var children: [Node]
+public convenience init(children: [Child] = [])
+```
+
+
+### init(_:)
+
+```swift
+public convenience init(_ builder: () -> BlockConvertible)
+```
+
+
+## Properties
+
+### cmark_node_type
+
+```swift
+var cmark_node_type: cmark_node_type
 ```
 
 
@@ -86,4 +98,18 @@ public func render(format: RenderingFormat, options: RenderingOptions = [], widt
 
 ### Returns
 The rendered text.
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
+```
 

@@ -9,7 +9,7 @@ public final class Item: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, [`ListItemConvertible`](ListItemConvertible), `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, [`ListItemConvertible`](ListItemConvertible), `CustomStringConvertible`
 
 ---
 
@@ -45,17 +45,17 @@ var cmark_node_type: cmark_node_type
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### listItemValue
 
 ```swift
 var listItemValue: [List.Item]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

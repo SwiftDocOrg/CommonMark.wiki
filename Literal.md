@@ -11,7 +11,7 @@ public protocol Literal: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -26,19 +26,19 @@ init(literal: String?)
 
 ## Required Properties
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### literal
 
 The literal contents of the element.
 
 ```swift
 var literal: String?
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

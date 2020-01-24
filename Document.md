@@ -11,7 +11,7 @@ public final class Document: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`, `CustomReflectable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomReflectable`, `CustomStringConvertible`
 
 ---
 
@@ -66,17 +66,17 @@ var cmark_node_type: cmark_node_type
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### customMirror
 
 ```swift
 var customMirror: Mirror
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

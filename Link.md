@@ -23,7 +23,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 

@@ -9,7 +9,7 @@ public protocol ContainerOfBlocks: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -24,13 +24,6 @@ Typealias(context: Optional("ContainerOfBlocks"), attributes: [], modifiers: [pu
 
 ## Required Properties
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### children
 
 The block's children.
@@ -40,12 +33,26 @@ var children: [Child]
 ```
 
 
+### description
+
+```swift
+var description: String
+```
+
+
 ## Required Methods
 
 ### hash(into:)
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 
 
@@ -129,11 +136,4 @@ Removes a block from the block's children.
 
 ### Returns
 `true` if successful, otherwise `false`.
-
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
 

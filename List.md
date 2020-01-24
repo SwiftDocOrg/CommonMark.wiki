@@ -27,7 +27,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -106,13 +106,6 @@ var tight: Bool
 > **Seealso**: `loose`
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### children
 
 The block's children.
@@ -122,14 +115,14 @@ var children: [Item]
 ```
 
 
-## Methods
-
-### hash(into:)
+### description
 
 ```swift
-public func hash(into hasher: inout Hasher)
+var description: String
 ```
 
+
+## Methods
 
 ### prepend(child:)
 
@@ -211,6 +204,13 @@ Removes a block from the block's children.
 
 ### Returns
 `true` if successful, otherwise `false`.
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
+```
 
 
 ### ==(lhs:rhs:)

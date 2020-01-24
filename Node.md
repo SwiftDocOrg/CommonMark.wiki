@@ -11,7 +11,7 @@ open class Node
 
 ## Inheritance
 
-`Hashable`, `CustomStringConvertible`, `Equatable`
+`Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 

@@ -9,7 +9,7 @@ public protocol ContainerOfInlineElements: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, `Equatable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -24,19 +24,19 @@ Typealias(context: Optional("ContainerOfInlineElements"), attributes: [], modifi
 
 ## Required Properties
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### children
 
 The block's children.
 
 ```swift
 var children: [Child]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

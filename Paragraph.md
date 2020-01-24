@@ -23,7 +23,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29/#thematic-breaks):
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `CustomStringConvertible`, [`InlineConvertible`](InlineConvertible), `Equatable`
+[`Node`](Node), [`InlineConvertible`](InlineConvertible), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -66,17 +66,17 @@ var cmark_node_type: cmark_node_type
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### inlineValue
 
 ```swift
 var inlineValue: [Inline & Node]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

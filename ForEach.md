@@ -9,7 +9,7 @@ public struct ForEach
 
 ## Inheritance
 
-[`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
+[`ListItemConvertible`](ListItemConvertible), [`BlockConvertible`](BlockConvertible)
 
 ---
 
@@ -24,16 +24,16 @@ public init<Values>(in values: Values, _ builder: (Values.Element) -> BlockConve
 
 ## Properties
 
-### blockValue
-
-```swift
-var blockValue: [Block & Node]
-```
-
-
 ### listItemValue
 
 ```swift
 var listItemValue: [List.Item]
+```
+
+
+### blockValue
+
+```swift
+var blockValue: [Block & Node]
 ```
 

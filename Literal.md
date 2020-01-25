@@ -26,19 +26,19 @@ init(literal: String?)
 
 ## Required Properties
 
+### description
+
+```swift
+var description: String
+```
+
+
 ### literal
 
 The literal contents of the element.
 
 ```swift
 var literal: String?
-```
-
-
-### description
-
-```swift
-var description: String
 ```
 
 

@@ -15,19 +15,19 @@ public protocol ContainerOfInlineElements: Node
 
 ## Required Properties
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### children
 
 The block's children.
 
 ```swift
 var children: [Inline & Node]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 

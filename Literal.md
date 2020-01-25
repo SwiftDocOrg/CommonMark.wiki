@@ -11,7 +11,7 @@ public protocol Literal: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `CustomStringConvertible`, `Equatable`, `Hashable`
 
 ---
 
@@ -26,6 +26,13 @@ init(literal: String?)
 
 ## Required Properties
 
+### description
+
+```swift
+var description: String
+```
+
+
 ### literal
 
 The literal contents of the element.
@@ -35,25 +42,18 @@ var literal: String?
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ## Required Methods
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
 
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 

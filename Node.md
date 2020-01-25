@@ -11,7 +11,7 @@ open class Node
 
 ## Inheritance
 
-`Hashable`, `Equatable`, `CustomStringConvertible`
+`CustomStringConvertible`, `Equatable`, `Hashable`
 
 ---
 
@@ -69,16 +69,16 @@ var description: String
 
 ## Methods
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 

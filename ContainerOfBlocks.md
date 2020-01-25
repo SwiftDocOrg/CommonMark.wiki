@@ -9,29 +9,11 @@ public protocol ContainerOfBlocks: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `CustomStringConvertible`, `Equatable`, `Hashable`
 
 ---
 
-## Associated Types
-
-### Child
-
-```swift
-Typealias(context: Optional("ContainerOfBlocks"), attributes: [], modifiers: [public], keyword: "typealias", name: "Child", initializedType: Optional("Block & Node"), genericParameters: [], genericRequirements: [])
-```
-
-
 ## Required Properties
-
-### children
-
-The block's children.
-
-```swift
-var children: [Child]
-```
-
 
 ### description
 
@@ -40,14 +22,16 @@ var description: String
 ```
 
 
-## Required Methods
+### children
 
-### hash(into:)
+The block's children.
 
 ```swift
-public func hash(into hasher: inout Hasher)
+var children: [Block & Node]
 ```
 
+
+## Required Methods
 
 ### ==(lhs:rhs:)
 
@@ -61,7 +45,7 @@ public static func ==(lhs: Node, rhs: Node) -> Bool
 Adds a block to the beginning of the block's children.
 
 ```swift
-@discardableResult public func prepend(child: Child) -> Bool
+@discardableResult public func prepend(child: Block & Node) -> Bool
 ```
 
 ### Parameters
@@ -77,7 +61,7 @@ Adds a block to the beginning of the block's children.
 Adds a block to the end of the block's children.
 
 ```swift
-@discardableResult public func append(child: Child) -> Bool
+@discardableResult public func append(child: Block & Node) -> Bool
 ```
 
 ### Parameters
@@ -93,7 +77,7 @@ Adds a block to the end of the block's children.
 Inserts a block to the block's children before a specified sibling.
 
 ```swift
-@discardableResult public func insert(child: Child, before sibling: Child) -> Bool
+@discardableResult public func insert(child: Block & Node, before sibling: Block & Node) -> Bool
 ```
 
 ### Parameters
@@ -110,7 +94,7 @@ Inserts a block to the block's children before a specified sibling.
 Inserts a block to the block's children after a specified sibling.
 
 ```swift
-@discardableResult public func insert(child: Child, after sibling: Child) -> Bool
+@discardableResult public func insert(child: Block & Node, after sibling: Block & Node) -> Bool
 ```
 
 ### Parameters
@@ -127,7 +111,7 @@ Inserts a block to the block's children after a specified sibling.
 Removes a block from the block's children.
 
 ```swift
-@discardableResult public func remove(child: Child) -> Bool
+@discardableResult public func remove(child: Block & Node) -> Bool
 ```
 
 ### Parameters
@@ -136,4 +120,11 @@ Removes a block from the block's children.
 
 ### Returns
 `true` if successful, otherwise `false`.
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
+```
 

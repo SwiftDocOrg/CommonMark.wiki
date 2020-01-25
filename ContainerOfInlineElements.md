@@ -9,18 +9,9 @@ public protocol ContainerOfInlineElements: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `CustomStringConvertible`, `Equatable`, `Hashable`
 
 ---
-
-## Associated Types
-
-### Child
-
-```swift
-Typealias(context: Optional("ContainerOfInlineElements"), attributes: [], modifiers: [public], keyword: "typealias", name: "Child", initializedType: Optional("Inline & Node"), genericParameters: [], genericRequirements: [])
-```
-
 
 ## Required Properties
 
@@ -36,18 +27,11 @@ var description: String
 The block's children.
 
 ```swift
-var children: [Child]
+var children: [Inline & Node]
 ```
 
 
 ## Required Methods
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
 
 ### ==(lhs:rhs:)
 
@@ -61,7 +45,7 @@ public static func ==(lhs: Node, rhs: Node) -> Bool
 Adds an inline element to the beginning of the block's children.
 
 ```swift
-@discardableResult public func prepend(child: Child) -> Bool
+@discardableResult public func prepend(child: Inline & Node) -> Bool
 ```
 
 ### Parameters
@@ -77,7 +61,7 @@ Adds an inline element to the beginning of the block's children.
 Adds an inline element to the end of the block's children.
 
 ```swift
-@discardableResult public func append(child: Child) -> Bool
+@discardableResult public func append(child: Inline & Node) -> Bool
 ```
 
 ### Parameters
@@ -93,7 +77,7 @@ Adds an inline element to the end of the block's children.
 Inserts an inline element to the block's children before a specified sibling.
 
 ```swift
-@discardableResult public func insert(child: Child, before sibling: Child) -> Bool
+@discardableResult public func insert(child: Inline & Node, before sibling: Inline & Node) -> Bool
 ```
 
 ### Parameters
@@ -110,7 +94,7 @@ Inserts an inline element to the block's children before a specified sibling.
 Inserts an inline element to the block's children after a specified sibling.
 
 ```swift
-@discardableResult public func insert(child: Child, after sibling: Child) -> Bool
+@discardableResult public func insert(child: Inline & Node, after sibling: Inline & Node) -> Bool
 ```
 
 ### Parameters
@@ -127,7 +111,7 @@ Inserts an inline element to the block's children after a specified sibling.
 Removes an inline element from the block's children.
 
 ```swift
-@discardableResult public func remove(child: Child) -> Bool
+@discardableResult public func remove(child: Inline & Node) -> Bool
 ```
 
 ### Parameters
@@ -136,4 +120,11 @@ Removes an inline element from the block's children.
 
 ### Returns
 `true` if successful, otherwise `false`.
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
+```
 

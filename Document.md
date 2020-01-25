@@ -11,7 +11,7 @@ public final class Document: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`, `CustomReflectable`
+[`Node`](Node), `CustomStringConvertible`, `Equatable`, `CustomReflectable`, `Hashable`
 
 ---
 
@@ -46,7 +46,7 @@ public convenience init(_ commonmark: String, options: ParsingOptions = []) thro
 ### init(children:)
 
 ```swift
-public convenience init(children: [Child] = [])
+public convenience init(children: [Block & Node] = [])
 ```
 
 
@@ -100,16 +100,16 @@ public func render(format: RenderingFormat, options: RenderingOptions = [], widt
 The rendered text.
 
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 

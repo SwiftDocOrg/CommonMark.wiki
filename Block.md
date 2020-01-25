@@ -11,7 +11,7 @@ public protocol Block
 
 ## Conforming Types
 
-[`ContainerBlock`](ContainerBlock), [`Fragment`](Fragment), [`LeafBlock`](LeafBlock), [`Section`](Section)
+[`ContainerBlock`](ContainerBlock), [`LeafBlock`](LeafBlock)
 
 ---
 

@@ -19,3 +19,10 @@ public protocol Inline
 var inlineValue: [Inline & Node]
 ```
 
+
+#### listItemValue
+
+```swift
+var listItemValue: [List.Item]
+```
+

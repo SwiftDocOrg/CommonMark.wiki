@@ -1,7 +1,7 @@
 # Section
 
 ```swift
-public struct Section: Block
+public struct Section
 ```
 
 
@@ -9,7 +9,7 @@ public struct Section: Block
 
 ## Inheritance
 
-[`Block`](Block), [`BlockConvertible`](BlockConvertible)
+[`BlockConvertible`](BlockConvertible)
 
 ---
 
@@ -23,6 +23,13 @@ public init(levelAdjustment: Int = +1, _ builder: () -> BlockConvertible)
 
 
 ## Properties
+
+### children
+
+```swift
+var children: [Block & Node] = []
+```
+
 
 ### blockValue
 

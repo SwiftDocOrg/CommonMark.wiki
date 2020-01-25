@@ -11,7 +11,7 @@ public final class Document: Node
 
 ## Inheritance
 
-[`Node`](Node), `CustomReflectable`, `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
 
 ---
 
@@ -66,13 +66,6 @@ var cmark_node_type: cmark_node_type
 ```
 
 
-### customMirror
-
-```swift
-var customMirror: Mirror
-```
-
-
 ### description
 
 ```swift
@@ -100,16 +93,16 @@ public func render(format: RenderingFormat, options: RenderingOptions = [], widt
 The rendered text.
 
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 

@@ -11,6 +11,7 @@
 - [`Document.RenderingFormat`](Document_RenderingFormat)
 - [`Document.RenderingOptions`](Document_RenderingOptions)
 - [`Emphasis`](Emphasis)
+- [`ForEach`](ForEach)
 - [`Fragment`](Fragment)
 - [`HTML`](HTML)
 - [`HTMLBlock`](HTMLBlock)

@@ -1,7 +1,7 @@
 # Fragment
 
 ```swift
-public struct Fragment: Block
+public struct Fragment
 ```
 
 
@@ -9,7 +9,7 @@ public struct Fragment: Block
 
 ## Inheritance
 
-[`Block`](Block), [`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
+[`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
 
 ---
 
@@ -22,7 +22,21 @@ public init(_ builder: () -> String)
 ```
 
 
+### init(_:)
+
+```swift
+public init(_ builder: () -> BlockConvertible)
+```
+
+
 ## Properties
+
+### children
+
+```swift
+var children: [Block & Node] = []
+```
+
 
 ### blockValue
 

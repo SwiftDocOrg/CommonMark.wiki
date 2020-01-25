@@ -9,7 +9,7 @@ public protocol BlockConvertible
 
 ## Conforming Types
 
-[`Fragment`](Fragment), [`Section`](Section), `String`
+[`ForEach`](ForEach), [`Fragment`](Fragment), [`Section`](Section), `String`
 
 ---
 

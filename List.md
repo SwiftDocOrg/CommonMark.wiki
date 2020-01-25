@@ -27,7 +27,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
 
 ---
 
@@ -48,10 +48,24 @@ public convenience init(delimiter: Delimiter = .none, children: [List.Item] = []
 ```
 
 
-### init(delimiter:_:)
+### init(delimiter:tight:_:)
 
 ```swift
-public convenience init(delimiter: Delimiter = .none, _ builder: () -> ListItemConvertible)
+public convenience init(delimiter: Delimiter = .none, tight: Bool = true, _ builder: () -> ListItemConvertible)
+```
+
+
+### init(of:delimiter:tight:_:)
+
+```swift
+public convenience init<Values>(of values: Values, delimiter: Delimiter = .none, tight: Bool = true, _ builder: (Values.Element) -> ListItemConvertible) where Values: Sequence
+```
+
+
+### init(of:delimiter:tight:_:)
+
+```swift
+public convenience init<Values>(of values: Values, delimiter: Delimiter = .none, tight: Bool = true, _ closure: (Values.Element) -> String) where Values: Sequence
 ```
 
 
@@ -206,16 +220,16 @@ Removes a block from the block's children.
 `true` if successful, otherwise `false`.
 
 
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
 ### ==(lhs:rhs:)
 
 ```swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+
+### hash(into:)
+
+```swift
+public func hash(into hasher: inout Hasher)
 ```
 

@@ -9,7 +9,7 @@ public protocol ListItemConvertible
 
 ## Conforming Types
 
-[`Fragment`](Fragment), [`List.Item`](List_Item)
+[`ForEach`](ForEach), [`Fragment`](Fragment), [`List.Item`](List_Item)
 
 ---
 

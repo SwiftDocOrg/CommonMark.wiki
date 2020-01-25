@@ -9,11 +9,18 @@ public protocol ContainerOfInlineElements: Node
 
 ## Inheritance
 
-[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
+[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
 
 ---
 
 ## Required Properties
+
+### description
+
+```swift
+var description: String
+```
+
 
 ### children
 
@@ -24,14 +31,14 @@ var children: [Inline & Node]
 ```
 
 
-### description
+## Required Methods
+
+### ==(lhs:rhs:)
 
 ```swift
-var description: String
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 
-
-## Required Methods
 
 ### prepend(child:)
 
@@ -119,12 +126,5 @@ Removes an inline element from the block's children.
 
 ```swift
 public func hash(into hasher: inout Hasher)
-```
-
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

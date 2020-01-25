@@ -9,7 +9,7 @@ public final class Item: Node
 
 ## Inheritance
 
-[`Node`](Node), [`ListItemConvertible`](ListItemConvertible), `CustomStringConvertible`, `Equatable`, `Hashable`
+[`Node`](Node), [`ListItemConvertible`](ListItemConvertible), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -59,19 +59,19 @@ var listItemValue: [List.Item]
 ```
 
 
-### description
-
-```swift
-var description: String
-```
-
-
 ### children
 
 The list item's children.
 
 ```swift
 var children: [Node]
+```
+
+
+### description
+
+```swift
+var description: String
 ```
 
 
@@ -159,16 +159,16 @@ Removes a node from the list item's children.
 `true` if successful, otherwise `false`.
 
 
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
 ### hash(into:)
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

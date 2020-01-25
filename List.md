@@ -27,7 +27,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](Node), `CustomStringConvertible`, `Equatable`, `Hashable`
+[`Node`](Node), `Hashable`, `Equatable`, `CustomStringConvertible`
 
 ---
 
@@ -206,16 +206,16 @@ Removes a block from the block's children.
 `true` if successful, otherwise `false`.
 
 
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
 ### hash(into:)
 
 ```swift
 public func hash(into hasher: inout Hasher)
+```
+
+
+### ==(lhs:rhs:)
+
+```swift
+public static func ==(lhs: Node, rhs: Node) -> Bool
 ```
 

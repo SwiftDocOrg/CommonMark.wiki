@@ -9,7 +9,7 @@ public struct Fragment: Block
 
 ## Inheritance
 
-[`Block`](Block), [`ListItemConvertible`](ListItemConvertible), [`BlockConvertible`](BlockConvertible)
+[`Block`](Block), [`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
 
 ---
 
@@ -24,16 +24,16 @@ public init(_ builder: () -> String)
 
 ## Properties
 
-### listItemValue
-
-```swift
-var listItemValue: [List.Item]
-```
-
-
 ### blockValue
 
 ```swift
 var blockValue: [Block & Node]
+```
+
+
+### listItemValue
+
+```swift
+var listItemValue: [List.Item]
 ```
 

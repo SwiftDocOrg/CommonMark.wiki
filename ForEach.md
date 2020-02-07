@@ -1,39 +1,33 @@
 # ForEach
 
-```swift
+``` swift
 public struct ForEach
 ```
 
-
----
-
-## Inheritance
-
-[`ListItemConvertible`](ListItemConvertible), [`BlockConvertible`](BlockConvertible)
-
----
-
 ## Initializers
 
-### init(in:_:)
+## init(in:\_:)
 
-```swift
+``` swift
 public init<Values>(in values: Values, _ builder: (Values.Element) -> BlockConvertible) where Values: Sequence
 ```
 
-
 ## Properties
 
-### listItemValue
+## listItemValue
 
-```swift
+``` swift
 var listItemValue: [List.Item]
 ```
 
+## blockValue
 
-### blockValue
-
-```swift
+``` swift
 var blockValue: [Block & Node]
 ```
 
+## children
+
+``` swift
+var children: [BlockConvertible] = []
+```

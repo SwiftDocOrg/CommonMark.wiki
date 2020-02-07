@@ -1,23 +1,31 @@
 # InlineConvertible
 
-```swift
+``` swift
 public protocol InlineConvertible
 ```
 
+## Requirements
 
----
+## inlineValue
 
-## Conforming Types
-
-[`Paragraph`](Paragraph), `String`
-
----
-
-## Required Properties
-
-### inlineValue
-
-```swift
+``` swift
 var inlineValue: [Inline & Node]
 ```
 
+## inlineValue
+
+``` swift
+var inlineValue: [Inline & Node]
+```
+
+## inlineValue
+
+``` swift
+var inlineValue: [Inline & Node]
+```
+
+## inlineValue
+
+``` swift
+var inlineValue: [Inline & Node]
+```

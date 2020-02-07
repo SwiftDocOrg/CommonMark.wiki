@@ -2,7 +2,7 @@
 
 A soft line break.
 
-```swift
+``` swift
 public final class SoftLineBreak: Node
 ```
 
@@ -17,52 +17,22 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > either as a line ending or as a space.
 > The result will be the same in browsers.)
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init()
+## init()
 
-```swift
+``` swift
 public convenience init()
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

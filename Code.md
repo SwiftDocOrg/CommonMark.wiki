@@ -2,7 +2,7 @@
 
 A code span.
 
-```swift
+``` swift
 public final class Code: Node
 ```
 
@@ -13,59 +13,28 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > A code span begins with a backtick string
 > and ends with a backtick string of equal length.
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(literal:)
+## init(literal:)
 
-```swift
+``` swift
 public convenience init(literal: String? = nil)
 ```
 
+## init(\_:)
 
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ closure: () -> String)
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

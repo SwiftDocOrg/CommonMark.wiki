@@ -1,23 +1,25 @@
 # ListItemConvertible
 
-```swift
+``` swift
 public protocol ListItemConvertible
 ```
 
+## Requirements
 
----
+## listItemValue
 
-## Conforming Types
-
-[`ForEach`](ForEach), [`Fragment`](Fragment), [`List.Item`](List_Item)
-
----
-
-## Required Properties
-
-### listItemValue
-
-```swift
+``` swift
 var listItemValue: [List.Item]
 ```
 
+## listItemValue
+
+``` swift
+var listItemValue: [List.Item]
+```
+
+## listItemValue
+
+``` swift
+var listItemValue: [List.Item]
+```

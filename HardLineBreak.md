@@ -2,7 +2,7 @@
 
 A hard line break.
 
-```swift
+``` swift
 public final class HardLineBreak: Node
 ```
 
@@ -16,52 +16,22 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > is parsed as a hard line break
 > (rendered in HTML as a `<br />` tag):
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init()
+## init()
 
-```swift
+``` swift
 public convenience init()
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

@@ -1,53 +1,45 @@
 # Fragment
 
-```swift
+``` swift
 public struct Fragment
 ```
 
-
----
-
-## Inheritance
-
-[`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
-
----
-
 ## Initializers
 
-### init(_:)
+## init(children:)
 
-```swift
+``` swift
+init(children: [Block & Node])
+```
+
+## init(\_:)
+
+``` swift
 public init(_ builder: () -> String)
 ```
 
+## init(\_:)
 
-### init(_:)
-
-```swift
+``` swift
 public init(_ builder: () -> BlockConvertible)
 ```
 
-
 ## Properties
 
-### children
+## blockValue
 
-```swift
-var children: [Block & Node] = []
-```
-
-
-### blockValue
-
-```swift
+``` swift
 var blockValue: [Block & Node]
 ```
 
+## listItemValue
 
-### listItemValue
-
-```swift
+``` swift
 var listItemValue: [List.Item]
 ```
 
+## children
+
+``` swift
+var children: [Block & Node] = []
+```

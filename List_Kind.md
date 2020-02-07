@@ -1,30 +1,27 @@
 # List.Kind
 
-```swift
+``` swift
 public enum Kind
 ```
-
-
----
 
 ## Inheritance
 
 `Hashable`
 
----
+## Nested Types
 
-## Cases
+[`List.Kind.Delimiter`](List_Kind_Delimiter)
 
-### bullet
+## Enumeration Cases
 
-```swift
-case bullet
-```
+## ordered
 
-
-### ordered
-
-```swift
+``` swift
 case ordered
 ```
 
+## bullet
+
+``` swift
+case bullet
+```

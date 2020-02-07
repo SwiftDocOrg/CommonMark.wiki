@@ -1,24 +1,19 @@
 # StringBuilder
 
-```swift
+``` swift
 @_functionBuilder public struct StringBuilder
 ```
 
-
----
-
 ## Methods
 
-### buildBlock(_:)
+## buildBlock(\_:)
 
-```swift
-public static func buildBlock(_ string: String) -> String
-```
-
-
-### buildBlock(_:)
-
-```swift
+``` swift
 public static func buildBlock(_ strings: String) -> String
 ```
 
+## buildBlock(\_:)
+
+``` swift
+public static func buildBlock(_ string: String) -> String
+```

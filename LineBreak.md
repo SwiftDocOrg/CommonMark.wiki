@@ -2,7 +2,6 @@
 
 A line break element.
 
-```swift
+``` swift
 public protocol LineBreak
 ```
-

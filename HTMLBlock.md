@@ -2,7 +2,7 @@
 
 An HTML block.
 
-```swift
+``` swift
 public final class HTMLBlock: Node
 ```
 
@@ -13,73 +13,40 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > An HTML block is a group of lines that is treated as raw HTML
 > (and will not be escaped in HTML output).
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(literal:)
+## init(literal:)
 
-```swift
+``` swift
 public convenience init(literal: String? = nil)
 ```
 
+## init(literal:children:)
 
-### init(literal:children:)
-
-```swift
+``` swift
 public convenience init(literal: String, children: [Inline & Node] = [])
 ```
 
+## init(\_:)
 
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ closure: () -> String)
 ```
 
+## init(\_:\_:)
 
-### init(_:_:)
-
-```swift
+``` swift
 public convenience init(_ literal: String, _ builder: () -> InlineConvertible)
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

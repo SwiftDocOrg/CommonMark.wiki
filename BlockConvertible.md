@@ -1,23 +1,25 @@
 # BlockConvertible
 
-```swift
+``` swift
 public protocol BlockConvertible
 ```
 
+## Requirements
 
----
+## blockValue
 
-## Conforming Types
-
-[`ForEach`](ForEach), [`Fragment`](Fragment), [`Section`](Section), `String`
-
----
-
-## Required Properties
-
-### blockValue
-
-```swift
+``` swift
 var blockValue: [Block & Node]
 ```
 
+## blockValue
+
+``` swift
+var blockValue: [Block & Node]
+```
+
+## blockValue
+
+``` swift
+var blockValue: [Block & Node]
+```

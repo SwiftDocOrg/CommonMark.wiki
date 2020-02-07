@@ -2,7 +2,7 @@
 
 A heading.
 
-```swift
+``` swift
 public final class Heading: Node
 ```
 
@@ -37,80 +37,52 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > code fence, ATX heading, block quote,
 > thematic break, list item, or HTML block.
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(level:text:)
+## init(level:\_:)
 
-```swift
-public convenience init(level: Int, text string: String)
-```
-
-
-### init(level:children:)
-
-```swift
-public convenience init(level: Int, children: [Inline & Node] = [])
-```
-
-
-### init(level:_:)
-
-```swift
+``` swift
 public convenience init(level: Int = 1, _ closure: () -> String)
 ```
 
+## init(level:\_:)
 
-### init(level:_:)
-
-```swift
+``` swift
 public convenience init(level: Int = 1, _ builder: () -> InlineConvertible)
 ```
 
+## init(level:text:)
+
+``` swift
+public convenience init(level: Int, text string: String)
+```
+
+## init(level:children:)
+
+``` swift
+public convenience init(level: Int, children: [Inline & Node] = [])
+```
 
 ## Properties
 
-### cmark_node_type
+## level
 
-```swift
-var cmark_node_type: cmark_node_type
-```
-
-
-### level
-
-```swift
+``` swift
 var level: Int
 ```
 
+## cmark\_node\_type
 
-### description
-
-```swift
-var description: String
+``` swift
+var cmark_node_type: cmark_node_type
 ```
 
+## levelRange
 
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
+``` swift
+let levelRange: ClosedRange<Int> = 1...6
 ```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

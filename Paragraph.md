@@ -2,7 +2,7 @@
 
 A paragraph.
 
-```swift
+``` swift
 public final class Paragraph: Node
 ```
 
@@ -18,80 +18,40 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29/#thematic-breaks):
 > The paragraph’s raw content is formed by
 > concatenating the lines and removing initial and final whitespace.
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), [`InlineConvertible`](InlineConvertible), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(text:replacingNewLinesWithBreaks:)
+## init(\_:)
 
-```swift
-public convenience init(text string: String, replacingNewLinesWithBreaks: Bool = true)
-```
-
-
-### init(children:)
-
-```swift
-public convenience init(children: [Inline & Node] = [])
-```
-
-
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ builder: () -> InlineConvertible)
 ```
 
+## init(text:replacingNewLinesWithBreaks:)
 
-### init(_:)
+``` swift
+public convenience init(text string: String, replacingNewLinesWithBreaks: Bool = true)
+```
 
-```swift
+## init(\_:)
+
+``` swift
 public convenience init(_ closure: () -> String)
 ```
 
+## init(children:)
+
+``` swift
+public convenience init(children: [Inline & Node] = [])
+```
 
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
-
-
-### inlineValue
-
-```swift
-var inlineValue: [Inline & Node]
-```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

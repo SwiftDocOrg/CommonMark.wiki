@@ -2,7 +2,7 @@
 
 A code block.
 
-```swift
+``` swift
 public final class CodeBlock: Node
 ```
 
@@ -27,80 +27,46 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > A fenced code block begins with a code fence,
 > indented no more than three spaces.
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(literal:)
+## init(literal:)
 
-```swift
+``` swift
 public convenience init(literal: String? = nil)
 ```
 
+## init(literal:fenceInfo:)
 
-### init(literal:fenceInfo:)
-
-```swift
+``` swift
 public convenience init(literal: String, fenceInfo: String? = nil)
 ```
 
+## init(\_:\_:)
 
-### init(_:)
-
-```swift
-public convenience init(_ closure: () -> String)
-```
-
-
-### init(_:_:)
-
-```swift
+``` swift
 public convenience init(_ fenceInfo: String, _ builder: () -> String)
 ```
 
+## init(\_:)
+
+``` swift
+public convenience init(_ closure: () -> String)
+```
 
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
 
+## fenceInfo
 
-### fenceInfo
-
-```swift
+``` swift
 var fenceInfo: String?
 ```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

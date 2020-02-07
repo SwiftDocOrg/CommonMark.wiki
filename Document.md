@@ -2,107 +2,386 @@
 
 A CommonMark document.
 
-```swift
+``` swift
 public final class Document: Node
 ```
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Nested Types
 
-- [`Document.ParsingOptions`](Document_ParsingOptions)
-- [`Document.Position`](Document_Position)
-- [`Document.Error`](Document_Error)
-- [`Document.RenderingFormat`](Document_RenderingFormat)
-- [`Document.RenderingOptions`](Document_RenderingOptions)
-
----
+[`Children.CMarkNodeChildIterator.ContainerOfBlocks.Document.BlockQuote.ContainerOfBlocks.ContainerOfInlineElements`](Children_CMarkNodeChildIterator_ContainerOfBlocks_Document_BlockQuote_ContainerOfBlocks_ContainerOfInlineElements), [`Document.ParsingOptions`](Document_ParsingOptions)
 
 ## Initializers
 
-### init(_:options:)
+## init(\_:)
 
-Creates a document from a CommonMark string.
-
-```swift
-public convenience init(_ commonmark: String, options: ParsingOptions = []) throws
-```
-
-  - Parameter commonmark: A CommonMark string.
-
-### Parameters
-  - `Document.Error.invalid`
-    if a document couldn't be constructed with the provided source.
-
-
-
-### init(children:)
-
-```swift
-public convenience init(children: [Block & Node] = [])
-```
-
-
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ builder: () -> BlockConvertible)
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## children
 
-```swift
-var cmark_node_type: cmark_node_type
+The block's children.
+
+``` swift
+var children: [Inline & Node]
 ```
 
+## children
 
-### description
+The list item's children.
 
-```swift
-var description: String
+``` swift
+var children: [Node]
 ```
 
+## children
+
+The block's children.
+
+``` swift
+var children: [Block & Node]
+```
+
+## children
+
+The block's children.
+
+``` swift
+var children: [Item]
+```
 
 ## Methods
 
-### render(format:options:width:)
+## remove(child:)
 
-Render a document into a given format with the specified options.
+Removes an inline element from the block's children.
 
-```swift
-public func render(format: RenderingFormat, options: RenderingOptions = [], width: Int = 0) -> String
+``` swift
+@discardableResult public func remove(child: Inline & Node) -> Bool
 ```
 
 ### Parameters
 
-- format: The rendering format
-- options: The rendering options
-- width: The column width used to wrap lines for rendered output (`.commonmark`, `.man`, and `.latex` formats only). Must be a positive number. Pass `0` to prevent line wrapping.
+  - child: The inline element to remove.
 
 ### Returns
-The rendered text.
 
+`true` if successful, otherwise `false`.
 
-### ==(lhs:rhs:)
+## remove(child:)
 
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
+Removes a node from the list item's children.
+
+``` swift
+@discardableResult public func remove(child: Node) -> Bool
 ```
 
+### Parameters
 
-### hash(into:)
+  - child: The block to remove.
 
-```swift
-public func hash(into hasher: inout Hasher)
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## append(child:)
+
+Adds an inline element to the end of the block's children.
+
+``` swift
+@discardableResult public func append(child: Inline & Node) -> Bool
 ```
 
+### Parameters
+
+  - child: The inline element to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:before:)
+
+Inserts a block to the block's children before a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Item, before sibling: Item) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child before which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## prepend(child:)
+
+Adds a node to the beginning of the list item's children.
+
+``` swift
+@discardableResult public func prepend(child: Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## append(child:)
+
+Adds a node to the end of the list item's children.
+
+``` swift
+@discardableResult public func append(child: Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## append(child:)
+
+Adds a block to the end of the block's children.
+
+``` swift
+@discardableResult public func append(child: Block & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:after:)
+
+Inserts an inline element to the block's children after a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Inline & Node, after sibling: Inline & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The inline element to add.
+  - sibling: The child after which the inline element is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## remove(child:)
+
+Removes a block from the block's children.
+
+``` swift
+@discardableResult public func remove(child: Item) -> Bool
+```
+
+### Parameters
+
+  - child: The block to remove.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:before:)
+
+Inserts an inline element to the block's children before a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Inline & Node, before sibling: Inline & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The inline element to add.
+  - sibling: The child before which the inline element is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:after:)
+
+Inserts a block to the block's children after a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Block & Node, after sibling: Block & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child after which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## append(child:)
+
+Adds a block to the end of the block's children.
+
+``` swift
+@discardableResult public func append(child: Item) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## prepend(child:)
+
+Adds an inline element to the beginning of the block's children.
+
+``` swift
+@discardableResult public func prepend(child: Inline & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The inline element to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:before:)
+
+Inserts a node to the list item's children before a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Node, before sibling: Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child before which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## remove(child:)
+
+Removes a block from the block's children.
+
+``` swift
+@discardableResult public func remove(child: Block & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to remove.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## prepend(child:)
+
+Adds a block to the beginning of the block's children.
+
+``` swift
+@discardableResult public func prepend(child: Item) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:after:)
+
+Inserts a node to the list item's children after a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Node, after sibling: Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child after which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## prepend(child:)
+
+Adds a block to the beginning of the block's children.
+
+``` swift
+@discardableResult public func prepend(child: Block & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:after:)
+
+Inserts a block to the block's children after a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Item, after sibling: Item) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child after which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.
+
+## insert(child:before:)
+
+Inserts a block to the block's children before a specified sibling.
+
+``` swift
+@discardableResult public func insert(child: Block & Node, before sibling: Block & Node) -> Bool
+```
+
+### Parameters
+
+  - child: The block to add.
+  - sibling: The child before which the block is added
+
+### Returns
+
+`true` if successful, otherwise `false`.

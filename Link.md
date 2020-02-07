@@ -2,7 +2,7 @@
 
 A link.
 
-```swift
+``` swift
 public final class Link: Node
 ```
 
@@ -18,66 +18,46 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 > ## [6.7 Autolinks](https://spec.commonmark.org/0.29/#autolinks)
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Initializers
 
-### init(urlString:title:text:)
+## init(urlString:title:children:)
 
-```swift
-public convenience init(urlString: String, title: String? = nil, text string: String)
-```
-
-
-### init(urlString:title:children:)
-
-```swift
+``` swift
 public convenience init(urlString: String?, title: String?, children: [Inline & Node] = [])
 ```
 
+## init(urlString:title:text:)
 
-### init(urlString:title:_:)
+``` swift
+public convenience init(urlString: String, title: String? = nil, text string: String)
+```
 
-```swift
+## init(urlString:title:\_:)
+
+``` swift
 public convenience init(urlString: String?, title: String?, _ builder: () -> InlineConvertible)
 ```
 
-
 ## Properties
 
-### cmark_node_type
+## cmark\_node\_type
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
 
+## title
 
-### description
-
-```swift
-var description: String
+``` swift
+var title: String?
 ```
 
+## urlString
 
-## Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
+``` swift
+var urlString: String?
 ```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

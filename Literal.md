@@ -2,58 +2,26 @@
 
 An element with literal contents.
 
-```swift
+``` swift
 public protocol Literal: Node
 ```
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
+[`Node`](Node)
 
----
+## Requirements
 
-## Required Initializers
+## init(literal:)
 
-### init(literal:)
-
-```swift
+``` swift
 init(literal: String?)
 ```
 
-
-## Required Properties
-
-### description
-
-```swift
-var description: String
-```
-
-
-### literal
+## literal
 
 The literal contents of the element.
 
-```swift
+``` swift
 var literal: String?
 ```
-
-
-## Required Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

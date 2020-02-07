@@ -1,53 +1,23 @@
 # Linked
 
-```swift
+``` swift
 public protocol Linked: Node
 ```
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
+[`Node`](Node)
 
----
+## Requirements
 
-## Required Properties
+## title
 
-### description
-
-```swift
-var description: String
-```
-
-
-### urlString
-
-```swift
-var urlString: String?
-```
-
-
-### title
-
-```swift
+``` swift
 var title: String?
 ```
 
+## urlString
 
-## Required Methods
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
+``` swift
+var urlString: String?
 ```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

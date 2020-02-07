@@ -2,26 +2,20 @@
 
 A block structure element.
 
-```swift
+``` swift
 public protocol Block
 ```
 
-
----
-
 ## Conforming Types
 
-[`ContainerBlock`](ContainerBlock), [`LeafBlock`](LeafBlock)
+[`Block.ContainerBlock`](Block_ContainerBlock), [`Block.ContainerBlock.BlockQuote.List.List.Item.LeafBlock`](Block_ContainerBlock_BlockQuote_List_List_Item_LeafBlock)
 
----
+## Requirements
 
-## Generically Constrained Members
+## ContainerBlock
 
-### Required Properties
+A block that can contain other blocks.
 
-#### blockValue
-
-```swift
-var blockValue: [Block & Node]
+``` swift
+public protocol ContainerBlock: Block
 ```
-

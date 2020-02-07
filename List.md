@@ -2,7 +2,7 @@
 
 An ordered list.
 
-```swift
+``` swift
 public final class List: Node
 ```
 
@@ -22,214 +22,42 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 > (The reason for the length limit is that
 > with 10 digits we start seeing integer overflows in some browsers.)
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node)
 
 ## Nested Types
 
-- [`List.Kind`](List_Kind)
-- [`List.Delimiter`](List_Delimiter)
-- [`List.Item`](List_Item)
-
----
+[`List.Kind`](List_Kind)
 
 ## Initializers
 
-### init(delimiter:children:)
+## init(of:delimiter:tight:\_:)
 
-```swift
-public convenience init(delimiter: Delimiter = .none, children: [List.Item] = [])
-```
-
-
-### init(delimiter:tight:_:)
-
-```swift
-public convenience init(delimiter: Delimiter = .none, tight: Bool = true, _ builder: () -> ListItemConvertible)
-```
-
-
-### init(of:delimiter:tight:_:)
-
-```swift
-public convenience init<Values>(of values: Values, delimiter: Delimiter = .none, tight: Bool = true, _ builder: (Values.Element) -> ListItemConvertible) where Values: Sequence
-```
-
-
-### init(of:delimiter:tight:_:)
-
-```swift
+``` swift
 public convenience init<Values>(of values: Values, delimiter: Delimiter = .none, tight: Bool = true, _ closure: (Values.Element) -> String) where Values: Sequence
 ```
 
+## init(delimiter:tight:\_:)
 
-## Properties
-
-### cmark_node_type
-
-```swift
-var cmark_node_type: cmark_node_type
+``` swift
+public convenience init(delimiter: Delimiter = .none, tight: Bool = true, _ builder: () -> ListItemConvertible)
 ```
 
+## init(\_:)
 
-### kind
-
-```swift
-var kind: Kind
+``` swift
+public convenience init(_ closure: () -> String)
 ```
 
+## init(of:delimiter:tight:\_:)
 
-### delimiter
-
-```swift
-var delimiter: Delimiter
+``` swift
+public convenience init<Values>(of values: Values, delimiter: Delimiter = .none, tight: Bool = true, _ builder: (Values.Element) -> ListItemConvertible) where Values: Sequence
 ```
 
+## init(\_:)
 
-### loose
-
-Whether the list is loose.
-
-```swift
-var loose: Bool
+``` swift
+public convenience init(_ builder: () -> BlockConvertible)
 ```
-
-From the [CommonMark Spec](https://spec.commonmark.org/0.29):
-
-> A list is loose if any of its constituent list items
-> are separated by blank lines,
-> or if any of its constituent list items
-> directly contain two block-level elements with a blank line between them.
-> Otherwise a list is tight.
-
-
-### tight
-
-Whether the list is tight.
-
-```swift
-var tight: Bool
-```
-
-> **Seealso**: `loose`
-
-
-### children
-
-The block's children.
-
-```swift
-var children: [Item]
-```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-## Methods
-
-### prepend(child:)
-
-Adds a block to the beginning of the block's children.
-
-```swift
-@discardableResult public func prepend(child: Item) -> Bool
-```
-
-### Parameters
-
-- child: The block to add.
-
-### Returns
-`true` if successful, otherwise `false`.
-
-
-### append(child:)
-
-Adds a block to the end of the block's children.
-
-```swift
-@discardableResult public func append(child: Item) -> Bool
-```
-
-### Parameters
-
-- child: The block to add.
-
-### Returns
-`true` if successful, otherwise `false`.
-
-
-### insert(child:before:)
-
-Inserts a block to the block's children before a specified sibling.
-
-```swift
-@discardableResult public func insert(child: Item, before sibling: Item) -> Bool
-```
-
-### Parameters
-
-- child: The block to add.
-- sibling: The child before which the block is added
-
-### Returns
-`true` if successful, otherwise `false`.
-
-
-### insert(child:after:)
-
-Inserts a block to the block's children after a specified sibling.
-
-```swift
-@discardableResult public func insert(child: Item, after sibling: Item) -> Bool
-```
-
-### Parameters
-
-- child: The block to add.
-- sibling: The child after which the block is added
-
-### Returns
-`true` if successful, otherwise `false`.
-
-
-### remove(child:)
-
-Removes a block from the block's children.
-
-```swift
-@discardableResult public func remove(child: Item) -> Bool
-```
-
-### Parameters
-
-- child: The block to remove.
-
-### Returns
-`true` if successful, otherwise `false`.
-
-
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-

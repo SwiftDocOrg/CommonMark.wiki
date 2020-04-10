@@ -36,12 +36,6 @@ public convenience init(_ builder: () -> BlockConvertible)
 
 ## Properties
 
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```
-
 ### `children`
 
 The list item's children.

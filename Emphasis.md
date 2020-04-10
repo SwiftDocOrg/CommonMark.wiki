@@ -39,11 +39,3 @@ public convenience init(_ closure: () -> String)
 ``` swift
 public convenience init(_ builder: () -> InlineConvertible)
 ```
-
-## Properties
-
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```

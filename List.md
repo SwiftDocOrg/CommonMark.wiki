@@ -54,12 +54,6 @@ public convenience init<Values>(of values: Values, delimiter: Delimiter = .none,
 
 ## Properties
 
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```
-
 ### `kind`
 
 ``` swift

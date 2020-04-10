@@ -3,36 +3,22 @@
 A CommonMark node.
 
 ``` swift
-open class Node
+public class Node: Codable
 ```
 
 ## Inheritance
 
-`CustomStringConvertible`, `Equatable`, `Hashable`
+`Codable`, `CustomStringConvertible`, `Equatable`, `Hashable`
+
+## Initializers
+
+### `init(from:)`
+
+``` swift
+public required convenience init(from decoder: Decoder) throws
+```
 
 ## Properties
-
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```
-
-### `cmark_node`
-
-A pointer to the underlying `cmark_node` for the node.
-
-``` swift
-let cmark_node: OpaquePointer
-```
-
-### `managed`
-
-Whether the underlying `cmark_node` should be freed upon deallocation.
-
-``` swift
-var managed: Bool
-```
 
 ### `range`
 
@@ -57,6 +43,12 @@ var description: String
 ```
 
 ## Methods
+
+### `encode(to:)`
+
+``` swift
+public func encode(to encoder: Encoder) throws
+```
 
 ### `==(lhs:rhs:)`
 

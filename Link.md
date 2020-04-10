@@ -41,11 +41,3 @@ public convenience init(urlString: String?, title: String?, children: [Inline & 
 ``` swift
 public convenience init(urlString: String?, title: String?, _ builder: () -> InlineConvertible)
 ```
-
-## Properties
-
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```

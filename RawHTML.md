@@ -33,11 +33,3 @@ public convenience init(literal: String?)
 ``` swift
 public convenience init(_ closure: () -> String)
 ```
-
-## Properties
-
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```

@@ -69,12 +69,6 @@ public convenience init(level: Int = 1, _ builder: () -> InlineConvertible)
 
 ## Properties
 
-### `cmark_node_type`
-
-``` swift
-var cmark_node_type: cmark_node_type
-```
-
 ### `level`
 
 ``` swift

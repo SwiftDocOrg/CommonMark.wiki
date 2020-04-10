@@ -18,33 +18,29 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 [`Node`](Node)
 
-## Nested Types
-
-[`Block.ContainerBlock.BlockQuote.List.List.Item.LeafBlock`](Block_ContainerBlock_BlockQuote_List_List_Item_LeafBlock)
-
 ## Initializers
 
-## init(\_:)
-
-``` swift
-public convenience init(_ builder: () -> BlockConvertible)
-```
-
-## init(children:)
+### `init(children:)`
 
 ``` swift
 public convenience init(children: [Block & Node] = [])
 ```
 
-## init(\_:)
+### `init(_:)`
 
 ``` swift
 public convenience init(_ closure: () -> String)
 ```
 
+### `init(_:)`
+
+``` swift
+public convenience init(_ builder: () -> BlockConvertible)
+```
+
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type

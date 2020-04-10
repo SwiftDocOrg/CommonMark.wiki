@@ -33,39 +33,39 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(literal:)
+### `init(literal:)`
 
 ``` swift
 public convenience init(literal: String? = nil)
 ```
 
-## init(literal:fenceInfo:)
+### `init(literal:fenceInfo:)`
 
 ``` swift
 public convenience init(literal: String, fenceInfo: String? = nil)
 ```
 
-## init(\_:\_:)
-
-``` swift
-public convenience init(_ fenceInfo: String, _ builder: () -> String)
-```
-
-## init(\_:)
+### `init(_:)`
 
 ``` swift
 public convenience init(_ closure: () -> String)
 ```
 
+### `init(_:_:)`
+
+``` swift
+public convenience init(_ fenceInfo: String, _ builder: () -> String)
+```
+
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type
 ```
 
-## fenceInfo
+### `fenceInfo`
 
 ``` swift
 var fenceInfo: String?

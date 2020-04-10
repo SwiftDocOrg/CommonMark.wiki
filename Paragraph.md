@@ -20,38 +20,44 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29/#thematic-breaks):
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](Node), [`InlineConvertible`](InlineConvertible)
 
 ## Initializers
 
-## init(\_:)
-
-``` swift
-public convenience init(_ builder: () -> InlineConvertible)
-```
-
-## init(text:replacingNewLinesWithBreaks:)
+### `init(text:replacingNewLinesWithBreaks:)`
 
 ``` swift
 public convenience init(text string: String, replacingNewLinesWithBreaks: Bool = true)
 ```
 
-## init(\_:)
-
-``` swift
-public convenience init(_ closure: () -> String)
-```
-
-## init(children:)
+### `init(children:)`
 
 ``` swift
 public convenience init(children: [Inline & Node] = [])
 ```
 
+### `init(_:)`
+
+``` swift
+public convenience init(_ builder: () -> InlineConvertible)
+```
+
+### `init(_:)`
+
+``` swift
+public convenience init(_ closure: () -> String)
+```
+
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type
+```
+
+### `inlineValue`
+
+``` swift
+var inlineValue: [Inline & Node]
 ```

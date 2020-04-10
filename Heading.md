@@ -43,46 +43,40 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(level:\_:)
-
-``` swift
-public convenience init(level: Int = 1, _ closure: () -> String)
-```
-
-## init(level:\_:)
-
-``` swift
-public convenience init(level: Int = 1, _ builder: () -> InlineConvertible)
-```
-
-## init(level:text:)
+### `init(level:text:)`
 
 ``` swift
 public convenience init(level: Int, text string: String)
 ```
 
-## init(level:children:)
+### `init(level:children:)`
 
 ``` swift
 public convenience init(level: Int, children: [Inline & Node] = [])
 ```
 
-## Properties
-
-## level
+### `init(level:_:)`
 
 ``` swift
-var level: Int
+public convenience init(level: Int = 1, _ closure: () -> String)
 ```
 
-## cmark\_node\_type
+### `init(level:_:)`
+
+``` swift
+public convenience init(level: Int = 1, _ builder: () -> InlineConvertible)
+```
+
+## Properties
+
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type
 ```
 
-## levelRange
+### `level`
 
 ``` swift
-let levelRange: ClosedRange<Int> = 1...6
+var level: Int
 ```

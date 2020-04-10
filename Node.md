@@ -6,31 +6,19 @@ A CommonMark node.
 open class Node
 ```
 
-## Initializers
+## Inheritance
 
-## init()
-
-``` swift
-convenience init()
-```
-
-## init(\_:)
-
-Creates a node from a `cmark_node` pointer.
-
-``` swift
-init(_ cmark_node: OpaquePointer)
-```
-
-## init(nonrecursively:)
-
-``` swift
-convenience init(nonrecursively: Void)
-```
+`CustomStringConvertible`, `Equatable`, `Hashable`
 
 ## Properties
 
-## cmark\_node
+### `cmark_node_type`
+
+``` swift
+var cmark_node_type: cmark_node_type
+```
+
+### `cmark_node`
 
 A pointer to the underlying `cmark_node` for the node.
 
@@ -38,15 +26,15 @@ A pointer to the underlying `cmark_node` for the node.
 let cmark_node: OpaquePointer
 ```
 
-## managed
+### `managed`
 
 Whether the underlying `cmark_node` should be freed upon deallocation.
 
 ``` swift
-var managed: Bool = false
+var managed: Bool
 ```
 
-## range
+### `range`
 
 The line and column range of the element in the document.
 
@@ -54,13 +42,7 @@ The line and column range of the element in the document.
 var range: ClosedRange<Document.Position>
 ```
 
-## description
-
-``` swift
-var description: String
-```
-
-## parent
+### `parent`
 
 The parent of the element, if any.
 
@@ -68,35 +50,22 @@ The parent of the element, if any.
 var parent: Node?
 ```
 
-## cmark\_node\_type
+### `description`
 
 ``` swift
-var cmark_node_type: cmark_node_type
+var description: String
 ```
 
 ## Methods
 
-## hash(into:)
-
-``` swift
-public func hash(into hasher: inout Hasher)
-```
-
-## create(for:)
-
-Creates and returns the `Node` subclass corresponding to
-the type of a `cmark_node` pointer.
-
-``` swift
-static func create(for cmark_node: OpaquePointer!) -> Node?
-```
-
-### Returns
-
-An instance of a `Node` subclass.
-
-## \==(lhs:rhs:)
+### `==(lhs:rhs:)`
 
 ``` swift
 public static func ==(lhs: Node, rhs: Node) -> Bool
+```
+
+### `hash(into:)`
+
+``` swift
+public func hash(into hasher: inout Hasher)
 ```

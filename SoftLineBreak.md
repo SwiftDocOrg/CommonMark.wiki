@@ -23,7 +23,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init()
+### `init()`
 
 ``` swift
 public convenience init()
@@ -31,7 +31,7 @@ public convenience init()
 
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type

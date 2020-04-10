@@ -24,19 +24,19 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(urlString:title:children:)
-
-``` swift
-public convenience init(urlString: String?, title: String?, children: [Inline & Node] = [])
-```
-
-## init(urlString:title:text:)
+### `init(urlString:title:text:)`
 
 ``` swift
 public convenience init(urlString: String, title: String? = nil, text string: String)
 ```
 
-## init(urlString:title:\_:)
+### `init(urlString:title:children:)`
+
+``` swift
+public convenience init(urlString: String?, title: String?, children: [Inline & Node] = [])
+```
+
+### `init(urlString:title:_:)`
 
 ``` swift
 public convenience init(urlString: String?, title: String?, _ builder: () -> InlineConvertible)
@@ -44,20 +44,8 @@ public convenience init(urlString: String?, title: String?, _ builder: () -> Inl
 
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type
-```
-
-## title
-
-``` swift
-var title: String?
-```
-
-## urlString
-
-``` swift
-var urlString: String?
 ```

@@ -4,29 +4,27 @@
 public struct Section
 ```
 
+## Inheritance
+
+[`BlockConvertible`](BlockConvertible)
+
 ## Initializers
 
-## init(levelAdjustment:\_:)
+### `init(levelAdjustment:_:)`
 
 ``` swift
 public init(levelAdjustment: Int = +1, _ builder: () -> BlockConvertible)
 ```
 
-## init(children:)
-
-``` swift
-init(children: [Block & Node])
-```
-
 ## Properties
 
-## children
+### `children`
 
 ``` swift
-var children: [Block & Node] = []
+var children: [Block & Node]
 ```
 
-## blockValue
+### `blockValue`
 
 ``` swift
 var blockValue: [Block & Node]

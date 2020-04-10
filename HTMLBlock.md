@@ -19,25 +19,25 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(literal:)
+### `init(literal:)`
 
 ``` swift
 public convenience init(literal: String? = nil)
 ```
 
-## init(literal:children:)
+### `init(literal:children:)`
 
 ``` swift
 public convenience init(literal: String, children: [Inline & Node] = [])
 ```
 
-## init(\_:)
+### `init(_:)`
 
 ``` swift
 public convenience init(_ closure: () -> String)
 ```
 
-## init(\_:\_:)
+### `init(_:_:)`
 
 ``` swift
 public convenience init(_ literal: String, _ builder: () -> InlineConvertible)
@@ -45,7 +45,7 @@ public convenience init(_ literal: String, _ builder: () -> InlineConvertible)
 
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type

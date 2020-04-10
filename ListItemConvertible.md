@@ -11,15 +11,3 @@ public protocol ListItemConvertible
 ``` swift
 var listItemValue: [List.Item]
 ```
-
-## listItemValue
-
-``` swift
-var listItemValue: [List.Item]
-```
-
-## listItemValue
-
-``` swift
-var listItemValue: [List.Item]
-```

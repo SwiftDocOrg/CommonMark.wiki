@@ -1,37 +1,29 @@
 # List.Delimiter
 
-```swift
+``` swift
 public enum Delimiter
 ```
-
-
----
 
 ## Inheritance
 
 `Hashable`
 
----
+## Enumeration Cases
 
-## Cases
+### `none`
 
-### none
-
-```swift
+``` swift
 case none
 ```
 
+### `period`
 
-### period
-
-```swift
+``` swift
 case period(: Int = 1)
 ```
 
+### `parenthesis`
 
-### parenthesis
-
-```swift
+``` swift
 case parenthesis(: Int = 1)
 ```
-

@@ -10,13 +10,9 @@ public struct ParsingOptions: OptionSet
 
 `OptionSet`
 
-## Nested Types
-
-[`Document.ParsingOptions.Position`](Document_ParsingOptions_Position)
-
 ## Initializers
 
-## init(rawValue:)
+### `init(rawValue:)`
 
 ``` swift
 public init(rawValue: Int32 = CMARK_OPT_DEFAULT)
@@ -24,17 +20,17 @@ public init(rawValue: Int32 = CMARK_OPT_DEFAULT)
 
 ## Properties
 
-## rawValue
+### `rawValue`
 
 ``` swift
 var rawValue: Int32
 ```
 
-## smart
+### `smart`
 
 Convert ASCII punctuation characters
 to "smart" typographic punctuation characters.
 
 ``` swift
-let smart = RenderingOptions(rawValue: CMARK_OPT_SMART)
+let smart
 ```

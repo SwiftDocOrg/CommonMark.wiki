@@ -1,4 +1,4 @@
-# Block.ContainerBlock.BlockQuote.List.List.Item.LeafBlock
+# LeafBlock
 
 A block that can only contain inline elements.
 
@@ -8,4 +8,4 @@ public protocol LeafBlock: Block
 
 ## Inheritance
 
-[`Block`](Block), [`Block.ContainerBlock`](Block_ContainerBlock)
+[`Block`](Block)

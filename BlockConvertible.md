@@ -11,15 +11,3 @@ public protocol BlockConvertible
 ``` swift
 var blockValue: [Block & Node]
 ```
-
-## blockValue
-
-``` swift
-var blockValue: [Block & Node]
-```
-
-## blockValue
-
-``` swift
-var blockValue: [Block & Node]
-```

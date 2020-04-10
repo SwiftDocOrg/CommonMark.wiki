@@ -2,26 +2,20 @@
 
 An error when creating a document.
 
-```swift
+``` swift
 public enum Error
 ```
-
-
----
 
 ## Inheritance
 
 `Swift.Error`
 
----
+## Enumeration Cases
 
-## Cases
-
-### invalid
+### `invalid`
 
 A document couldn't be constructed with the provided source.
 
-```swift
+``` swift
 case invalid
 ```
-

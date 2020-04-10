@@ -19,13 +19,13 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(literal:)
+### `init(literal:)`
 
 ``` swift
 public convenience init(literal: String? = nil)
 ```
 
-## init(\_:)
+### `init(_:)`
 
 ``` swift
 public convenience init(_ closure: () -> String)
@@ -33,26 +33,8 @@ public convenience init(_ closure: () -> String)
 
 ## Properties
 
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
-```
-
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
-```
-
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type
-```
-
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
 ```

@@ -1,174 +1,141 @@
 # List.Item
 
-```swift
+``` swift
 public final class Item: Node
 ```
 
-
----
-
 ## Inheritance
 
-[`Node`](Node), [`ListItemConvertible`](ListItemConvertible), `Equatable`, `CustomStringConvertible`, `Hashable`
-
----
+[`Node`](Node), [`ListItemConvertible`](ListItemConvertible)
 
 ## Initializers
 
-### init(children:)
+### `init(children:)`
 
-```swift
+``` swift
 public convenience init(children: [Inline & Node] = [])
 ```
 
+### `init(children:)`
 
-### init(children:)
-
-```swift
+``` swift
 public convenience init(children: [Block & Node] = [])
 ```
 
+### `init(_:)`
 
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ closure: () -> String)
 ```
 
+### `init(_:)`
 
-### init(_:)
-
-```swift
+``` swift
 public convenience init(_ builder: () -> BlockConvertible)
 ```
 
-
 ## Properties
 
-### cmark_node_type
+### `cmark_node_type`
 
-```swift
+``` swift
 var cmark_node_type: cmark_node_type
 ```
 
-
-### listItemValue
-
-```swift
-var listItemValue: [List.Item]
-```
-
-
-### description
-
-```swift
-var description: String
-```
-
-
-### children
+### `children`
 
 The list item's children.
 
-```swift
+``` swift
 var children: [Node]
 ```
 
+### `listItemValue`
+
+``` swift
+var listItemValue: [List.Item]
+```
 
 ## Methods
 
-### ==(lhs:rhs:)
-
-```swift
-public static func ==(lhs: Node, rhs: Node) -> Bool
-```
-
-
-### hash(into:)
-
-```swift
-public func hash(into hasher: inout Hasher)
-```
-
-
-### prepend(child:)
+### `prepend(child:)`
 
 Adds a node to the beginning of the list item's children.
 
-```swift
+``` swift
 @discardableResult public func prepend(child: Node) -> Bool
 ```
 
-### Parameters
+#### Parameters
 
-- child: The block to add.
+  - child: The block to add.
 
-### Returns
+#### Returns
+
 `true` if successful, otherwise `false`.
 
-
-### append(child:)
+### `append(child:)`
 
 Adds a node to the end of the list item's children.
 
-```swift
+``` swift
 @discardableResult public func append(child: Node) -> Bool
 ```
 
-### Parameters
+#### Parameters
 
-- child: The block to add.
+  - child: The block to add.
 
-### Returns
+#### Returns
+
 `true` if successful, otherwise `false`.
 
-
-### insert(child:before:)
+### `insert(child:before:)`
 
 Inserts a node to the list item's children before a specified sibling.
 
-```swift
+``` swift
 @discardableResult public func insert(child: Node, before sibling: Node) -> Bool
 ```
 
-### Parameters
+#### Parameters
 
-- child: The block to add.
-- sibling: The child before which the block is added
+  - child: The block to add.
+  - sibling: The child before which the block is added
 
-### Returns
+#### Returns
+
 `true` if successful, otherwise `false`.
 
-
-### insert(child:after:)
+### `insert(child:after:)`
 
 Inserts a node to the list item's children after a specified sibling.
 
-```swift
+``` swift
 @discardableResult public func insert(child: Node, after sibling: Node) -> Bool
 ```
 
-### Parameters
+#### Parameters
 
-- child: The block to add.
-- sibling: The child after which the block is added
+  - child: The block to add.
+  - sibling: The child after which the block is added
 
-### Returns
+#### Returns
+
 `true` if successful, otherwise `false`.
 
-
-### remove(child:)
+### `remove(child:)`
 
 Removes a node from the list item's children.
 
-```swift
+``` swift
 @discardableResult public func remove(child: Node) -> Bool
 ```
 
-### Parameters
+#### Parameters
 
-- child: The block to remove.
+  - child: The block to remove.
 
-### Returns
+#### Returns
+
 `true` if successful, otherwise `false`.
-

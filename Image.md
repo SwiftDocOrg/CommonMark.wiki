@@ -16,7 +16,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Initializers
 
-## init(urlString:title:)
+### `init(urlString:title:)`
 
 ``` swift
 public convenience init(urlString: String, title: String? = nil)
@@ -24,7 +24,7 @@ public convenience init(urlString: String, title: String? = nil)
 
 ## Properties
 
-## cmark\_node\_type
+### `cmark_node_type`
 
 ``` swift
 var cmark_node_type: cmark_node_type

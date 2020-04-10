@@ -8,20 +8,16 @@ public enum Kind
 
 `Hashable`
 
-## Nested Types
-
-[`List.Kind.Delimiter`](List_Kind_Delimiter)
-
 ## Enumeration Cases
 
-## ordered
-
-``` swift
-case ordered
-```
-
-## bullet
+### `bullet`
 
 ``` swift
 case bullet
+```
+
+### `ordered`
+
+``` swift
+case ordered
 ```

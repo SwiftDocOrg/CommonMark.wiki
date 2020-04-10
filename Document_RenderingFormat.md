@@ -2,56 +2,48 @@
 
 Formats for rendering a document.
 
-```swift
+``` swift
 public enum RenderingFormat
 ```
 
+## Enumeration Cases
 
----
-
-## Cases
-
-### commonmark
+### `commonmark`
 
 CommonMark
 
-```swift
+``` swift
 case commonmark
 ```
 
-
-### html
+### `html`
 
 HTML
 
-```swift
+``` swift
 case html
 ```
 
-
-### xml
+### `xml`
 
 XML
 
-```swift
+``` swift
 case xml
 ```
 
-
-### latex
+### `latex`
 
 LaTeX
 
-```swift
+``` swift
 case latex
 ```
 
-
-### manpage
+### `manpage`
 
 Manpage
 
-```swift
+``` swift
 case manpage
 ```
-

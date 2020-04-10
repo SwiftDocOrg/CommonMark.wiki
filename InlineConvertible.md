@@ -11,21 +11,3 @@ public protocol InlineConvertible
 ``` swift
 var inlineValue: [Inline & Node]
 ```
-
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
-```
-
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
-```
-
-## inlineValue
-
-``` swift
-var inlineValue: [Inline & Node]
-```

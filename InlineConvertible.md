@@ -6,7 +6,7 @@ public protocol InlineConvertible
 
 ## Requirements
 
-## inlineValue
+### inlineValue
 
 ``` swift
 var inlineValue: [Inline & Node]

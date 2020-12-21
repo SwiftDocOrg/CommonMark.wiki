@@ -6,4 +6,4 @@ public protocol ContainerOfInlineElements: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)

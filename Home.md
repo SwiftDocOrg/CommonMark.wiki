@@ -1,58 +1,87 @@
 # Types
 
-  - [BlockQuote](BlockQuote)
-  - [Code](Code)
-  - [CodeBlock](CodeBlock)
-  - [CommonMarkBuilder](CommonMarkBuilder)
-  - [Document](Document)
-  - [Document.Error](Document_Error)
-  - [Document.ParsingOptions](Document_ParsingOptions)
-  - [Document.Position](Document_Position)
-  - [Emphasis](Emphasis)
-  - [ForEach](ForEach)
-  - [Fragment](Fragment)
-  - [HTMLBlock](HTMLBlock)
-  - [HardLineBreak](HardLineBreak)
-  - [Heading](Heading)
-  - [Image](Image)
-  - [Link](Link)
-  - [List](List)
-  - [List.Delimiter](List_Delimiter)
-  - [List.Item](List_Item)
-  - [List.Kind](List_Kind)
-  - [Node](Node)
-  - [Node.RenderingFormat](Node_RenderingFormat)
-  - [Node.RenderingOptions](Node_RenderingOptions)
-  - [Paragraph](Paragraph)
-  - [RawHTML](RawHTML)
-  - [Section](Section)
-  - [SoftLineBreak](SoftLineBreak)
-  - [StringBuilder](StringBuilder)
-  - [Strong](Strong)
-  - [Text](Text)
-  - [ThematicBreak](ThematicBreak)
+  - [BlockQuote](./BlockQuote):
+    A block quote.
+  - [CodeBlock](./CodeBlock):
+    A code block.
+  - [HTMLBlock](./HTMLBlock):
+    An HTML block.
+  - [Heading](./Heading):
+    A heading.
+  - [List](./List):
+    An ordered list.
+  - [List.Kind](./List_Kind)
+  - [List.Delimiter](./List_Delimiter)
+  - [List.Item](./List_Item)
+  - [Paragraph](./Paragraph):
+    A paragraph.
+  - [ThematicBreak](./ThematicBreak):
+    A thematic break.
+  - [Document](./Document):
+    A CommonMark document.
+  - [Document.ParsingOptions](./Document_ParsingOptions):
+    Options for parsing CommonMark text.
+  - [Document.Position](./Document_Position):
+    A position within a document.
+  - [Document.Error](./Document_Error):
+    An error when creating a document.
+  - [Code](./Code):
+    A code span.
+  - [Emphasis](./Emphasis):
+    An emphasis span.
+  - [HardLineBreak](./HardLineBreak):
+    A hard line break.
+  - [Image](./Image):
+    An image.
+  - [Link](./Link):
+    A link.
+  - [RawHTML](./RawHTML):
+    Raw HTML.
+  - [SoftLineBreak](./SoftLineBreak):
+    A soft line break.
+  - [Strong](./Strong):
+    A strong emphasis span.
+  - [Text](./Text):
+    Textual content.
+  - [Node](./Node):
+    A CommonMark node.
+  - [Node.RenderingFormat](./Node_RenderingFormat):
+    Formats for rendering a document.
+  - [Node.RenderingOptions](./Node_RenderingOptions):
+    Options for rendering a CommonMark document.
+  - [CommonMarkBuilder](./CommonMarkBuilder)
+  - [ForEach](./ForEach)
+  - [Fragment](./Fragment)
+  - [Section](./Section)
+  - [StringBuilder](./StringBuilder)
 
 # Protocols
 
-  - [Block](Block)
-  - [BlockConvertible](BlockConvertible)
-  - [ContainerBlock](ContainerBlock)
-  - [ContainerOfBlocks](ContainerOfBlocks)
-  - [ContainerOfInlineElements](ContainerOfInlineElements)
-  - [Inline](Inline)
-  - [InlineConvertible](InlineConvertible)
-  - [LeafBlock](LeafBlock)
-  - [LineBreak](LineBreak)
-  - [Linked](Linked)
-  - [ListItemConvertible](ListItemConvertible)
-  - [Literal](Literal)
+  - [Block](./Block):
+    A block structure element.
+  - [ContainerBlock](./ContainerBlock):
+    A block that can contain other blocks.
+  - [LeafBlock](./LeafBlock):
+    A block that can only contain inline elements.
+  - [ContainerOfBlocks](./ContainerOfBlocks)
+  - [ContainerOfInlineElements](./ContainerOfInlineElements)
+  - [Inline](./Inline):
+    An inline content element.
+  - [LineBreak](./LineBreak):
+    A line break element.
+  - [Linked](./Linked)
+  - [Literal](./Literal):
+    An element with literal contents.
+  - [BlockConvertible](./BlockConvertible)
+  - [InlineConvertible](./InlineConvertible)
+  - [ListItemConvertible](./ListItemConvertible)
 
-# Globals
+# Global Typealiases
 
-## Typealiases
+  - [Version](./Version):
+    A version number.
 
-  - [Version](Version)
+# Global Variables
 
-## Variables
-
-  - [version](version)
+  - [version](./version):
+    The version of CommonMark used by this package.

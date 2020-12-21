@@ -6,7 +6,7 @@ public protocol ListItemConvertible
 
 ## Requirements
 
-## listItemValue
+### listItemValue
 
 ``` swift
 var listItemValue: [List.Item]

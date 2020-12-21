@@ -6,4 +6,4 @@ public protocol Linked: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)

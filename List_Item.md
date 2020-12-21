@@ -6,7 +6,7 @@ public final class Item: Node
 
 ## Inheritance
 
-[`Node`](Node), [`ListItemConvertible`](ListItemConvertible)
+[`Node`](./Node), [`ListItemConvertible`](./ListItemConvertible)
 
 ## Initializers
 

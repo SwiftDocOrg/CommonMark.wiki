@@ -8,7 +8,7 @@ public final class Document: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)
 
 ## Initializers
 

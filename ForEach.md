@@ -6,7 +6,7 @@ public struct ForEach
 
 ## Inheritance
 
-[`BlockConvertible`](BlockConvertible), [`ListItemConvertible`](ListItemConvertible)
+[`BlockConvertible`](./BlockConvertible), [`ListItemConvertible`](./ListItemConvertible)
 
 ## Initializers
 

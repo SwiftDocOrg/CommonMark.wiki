@@ -39,11 +39,19 @@ if its scheme is `javascript:`, `vbscript:`, or `file:`,
 or if its scheme is `data:`
 and the MIME type of the encoded data isn't one of the following:
 
+  - `image/png`
+
+  - `image/gif`
+
+  - `image/jpeg`
+
+  - `image/webp`
+
 By default,
 raw HTML is replaced by a placeholder HTML comment.
 Unsafe links are replaced by empty strings.
 
-> Important: This option has an effect only when rendering HTML.
+> 
 
 ### `noBreaks`
 
@@ -53,7 +61,7 @@ Render softbreak elements as spaces.
 let noBreaks
 ```
 
-> Important: This option has no effect when rendering XML.
+> 
 
 ### `hardBreaks`
 
@@ -63,7 +71,7 @@ Render softbreak elements as hard line breaks.
 let hardBreaks
 ```
 
-> Important: This option has no effect when rendering XML.
+> 
 
 ### `includeSourcePosition`
 
@@ -74,4 +82,4 @@ to map the rendered output to the source input.
 let includeSourcePosition
 ```
 
-> Important: This option has an effect only when rendering HTML or XML.
+> 

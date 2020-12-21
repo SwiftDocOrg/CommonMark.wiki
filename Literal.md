@@ -8,4 +8,4 @@ public protocol Literal: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)

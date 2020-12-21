@@ -6,7 +6,7 @@ public struct Section
 
 ## Inheritance
 
-[`BlockConvertible`](BlockConvertible)
+[`BlockConvertible`](./BlockConvertible)
 
 ## Initializers
 
@@ -21,7 +21,7 @@ public init(levelAdjustment: Int = +1, _ builder: () -> BlockConvertible)
 ### `children`
 
 ``` swift
-var children: [Block & Node]
+var children: [Block & Node] = []
 ```
 
 ### `blockValue`

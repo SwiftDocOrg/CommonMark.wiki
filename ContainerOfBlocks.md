@@ -6,4 +6,4 @@ public protocol ContainerOfBlocks: Node
 
 ## Inheritance
 
-[`Node`](Node)
+[`Node`](./Node)

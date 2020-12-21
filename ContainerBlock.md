@@ -8,4 +8,4 @@ public protocol ContainerBlock: Block
 
 ## Inheritance
 
-[`Block`](Block)
+[`Block`](./Block)

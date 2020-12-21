@@ -34,3 +34,11 @@ to "smart" typographic punctuation characters.
 ``` swift
 let smart
 ```
+
+  - Straight quotes (" and ')
+    become curly quotes (“ ” and ‘ ’)
+
+  - Dashes (-- and ---) become
+    en-dashes (–) and em-dashes (—)
+
+  - Three consecutive full stops (...) become an ellipsis (…)

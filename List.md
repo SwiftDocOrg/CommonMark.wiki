@@ -94,17 +94,19 @@ var tight: Bool
 
 ### `children`
 
-The block's children.
+The list's items.
 
 ``` swift
 var children: [Item]
 ```
 
+> 
+
 ## Methods
 
 ### `prepend(child:)`
 
-Adds a block to the beginning of the block's children.
+Adds an item to the beginning of the list.
 
 ``` swift
 @discardableResult public func prepend(child: Item) -> Bool
@@ -112,7 +114,7 @@ Adds a block to the beginning of the block's children.
 
 #### Parameters
 
-  - child: The block to add.
+  - child: The item to add.
 
 #### Returns
 
@@ -120,7 +122,7 @@ Adds a block to the beginning of the block's children.
 
 ### `append(child:)`
 
-Adds a block to the end of the block's children.
+Adds an to the end of the list.
 
 ``` swift
 @discardableResult public func append(child: Item) -> Bool
@@ -128,7 +130,7 @@ Adds a block to the end of the block's children.
 
 #### Parameters
 
-  - child: The block to add.
+  - child: The item to add.
 
 #### Returns
 
@@ -136,7 +138,7 @@ Adds a block to the end of the block's children.
 
 ### `insert(child:before:)`
 
-Inserts a block to the block's children before a specified sibling.
+Inserts an item to the list before a specified sibling.
 
 ``` swift
 @discardableResult public func insert(child: Item, before sibling: Item) -> Bool
@@ -144,8 +146,8 @@ Inserts a block to the block's children before a specified sibling.
 
 #### Parameters
 
-  - child: The block to add.
-  - sibling: The child before which the block is added
+  - child: The item to add.
+  - sibling: The item before which the new item is added
 
 #### Returns
 
@@ -153,7 +155,7 @@ Inserts a block to the block's children before a specified sibling.
 
 ### `insert(child:after:)`
 
-Inserts a block to the block's children after a specified sibling.
+Inserts an item to the list after a specified sibling.
 
 ``` swift
 @discardableResult public func insert(child: Item, after sibling: Item) -> Bool
@@ -161,8 +163,8 @@ Inserts a block to the block's children after a specified sibling.
 
 #### Parameters
 
-  - child: The block to add.
-  - sibling: The child after which the block is added
+  - child: The item to add.
+  - sibling: The item after which the new item is added
 
 #### Returns
 
@@ -170,7 +172,7 @@ Inserts a block to the block's children after a specified sibling.
 
 ### `remove(child:)`
 
-Removes a block from the block's children.
+Removes an item from the list.
 
 ``` swift
 @discardableResult public func remove(child: Item) -> Bool
@@ -178,8 +180,20 @@ Removes a block from the block's children.
 
 #### Parameters
 
-  - child: The block to remove.
+  - child: The item to remove.
 
 #### Returns
 
 `true` if successful, otherwise `false`.
+
+### `removeChildren()`
+
+Removes and returns the list's items.
+
+``` swift
+@discardableResult public func removeChildren() -> [Item]
+```
+
+#### Returns
+
+An array of list items.

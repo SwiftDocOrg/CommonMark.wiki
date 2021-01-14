@@ -38,11 +38,13 @@ public convenience init(_ builder: () -> BlockConvertible)
 
 ### `children`
 
-The list item's children.
+The elements contained by the list item.
 
 ``` swift
 var children: [Node]
 ```
+
+> 
 
 ### `listItemValue`
 
@@ -62,7 +64,7 @@ Adds a node to the beginning of the list item's children.
 
 #### Parameters
 
-  - child: The block to add.
+  - child: The node to add.
 
 #### Returns
 
@@ -78,7 +80,7 @@ Adds a node to the end of the list item's children.
 
 #### Parameters
 
-  - child: The block to add.
+  - child: The node to add.
 
 #### Returns
 
@@ -94,8 +96,8 @@ Inserts a node to the list item's children before a specified sibling.
 
 #### Parameters
 
-  - child: The block to add.
-  - sibling: The child before which the block is added
+  - child: The node to add.
+  - sibling: The child before which the node is added
 
 #### Returns
 
@@ -111,8 +113,8 @@ Inserts a node to the list item's children after a specified sibling.
 
 #### Parameters
 
-  - child: The block to add.
-  - sibling: The child after which the block is added
+  - child: The node to add.
+  - sibling: The child after which the node is added
 
 #### Returns
 
@@ -128,8 +130,20 @@ Removes a node from the list item's children.
 
 #### Parameters
 
-  - child: The block to remove.
+  - child: The node to remove.
 
 #### Returns
 
 `true` if successful, otherwise `false`.
+
+### `removeChildren()`
+
+Removes and returns the list item's children.
+
+``` swift
+public func removeChildren() -> [Node]
+```
+
+#### Returns
+
+An array of nodes.

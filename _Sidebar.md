@@ -32,6 +32,7 @@
   - [Strong](./Strong)
   - [Text](./Text)
   - [ThematicBreak](./ThematicBreak)
+  - [VisitorContinueKind](./VisitorContinueKind)
 
 </details>
 
@@ -50,6 +51,8 @@
   - [Linked](./Linked)
   - [ListItemConvertible](./ListItemConvertible)
   - [Literal](./Literal)
+  - [Visitable](./Visitable)
+  - [Visitor](./Visitor)
 
 </details>
 

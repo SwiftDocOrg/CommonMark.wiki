@@ -49,6 +49,7 @@
     Formats for rendering a document.
   - [Node.RenderingOptions](./Node_RenderingOptions):
     Options for rendering a CommonMark document.
+  - [VisitorContinueKind](./VisitorContinueKind)
   - [CommonMarkBuilder](./CommonMarkBuilder)
   - [ForEach](./ForEach)
   - [Fragment](./Fragment)
@@ -72,6 +73,9 @@
   - [Linked](./Linked)
   - [Literal](./Literal):
     An element with literal contents.
+  - [Visitable](./Visitable)
+  - [Visitor](./Visitor):
+    Visitor for walking a visitable structure.
   - [BlockConvertible](./BlockConvertible)
   - [InlineConvertible](./InlineConvertible)
   - [ListItemConvertible](./ListItemConvertible)

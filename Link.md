@@ -20,7 +20,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](./Node)
+[`Node`](./Node), [`Visitable`](./Visitable)
 
 ## Initializers
 
@@ -40,4 +40,12 @@ public convenience init(urlString: String?, title: String?, children: [Inline & 
 
 ``` swift
 public convenience init(urlString: String?, title: String?, _ builder: () -> InlineConvertible)
+```
+
+## Methods
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
 ```

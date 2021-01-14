@@ -6,7 +6,7 @@ public final class Item: Node
 
 ## Inheritance
 
-[`Node`](./Node), [`ListItemConvertible`](./ListItemConvertible)
+[`Node`](./Node), [`Visitable`](./Visitable), [`ListItemConvertible`](./ListItemConvertible)
 
 ## Initializers
 
@@ -147,3 +147,9 @@ public func removeChildren() -> [Node]
 #### Returns
 
 An array of nodes.
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
+```

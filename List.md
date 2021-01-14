@@ -24,7 +24,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](./Node)
+[`Node`](./Node), [`Visitable`](./Visitable)
 
 ## Initializers
 
@@ -197,3 +197,9 @@ Removes and returns the list's items.
 #### Returns
 
 An array of list items.
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
+```

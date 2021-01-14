@@ -16,7 +16,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](./Node)
+[`Node`](./Node), [`Visitable`](./Visitable)
 
 ## Initializers
 
@@ -36,4 +36,12 @@ public convenience init(_ closure: () -> String)
 
 ``` swift
 public convenience init(_ builder: () -> BlockConvertible)
+```
+
+## Methods
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
 ```

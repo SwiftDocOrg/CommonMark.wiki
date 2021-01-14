@@ -8,7 +8,7 @@ public final class Document: Node
 
 ## Inheritance
 
-[`Node`](./Node)
+[`Node`](./Node), [`Visitable`](./Visitable)
 
 ## Initializers
 
@@ -39,4 +39,12 @@ public convenience init(children: [Block & Node] = [])
 
 ``` swift
 public convenience init(_ builder: () -> BlockConvertible)
+```
+
+## Methods
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
 ```

@@ -29,7 +29,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29):
 
 ## Inheritance
 
-[`Node`](./Node)
+[`Node`](./Node), [`Visitable`](./Visitable)
 
 ## Initializers
 
@@ -63,4 +63,12 @@ public convenience init(_ fenceInfo: String, _ builder: () -> String)
 
 ``` swift
 var fenceInfo: String?
+```
+
+## Methods
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
 ```

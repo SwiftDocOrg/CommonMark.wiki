@@ -20,7 +20,7 @@ From the [CommonMark Spec](https://spec.commonmark.org/0.29/#thematic-breaks):
 
 ## Inheritance
 
-[`Node`](./Node), [`InlineConvertible`](./InlineConvertible)
+[`Node`](./Node), [`Visitable`](./Visitable), [`InlineConvertible`](./InlineConvertible)
 
 ## Initializers
 
@@ -54,4 +54,12 @@ public convenience init(_ closure: () -> String)
 
 ``` swift
 var inlineValue: [Inline & Node]
+```
+
+## Methods
+
+### `accept(visitor:)`
+
+``` swift
+public func accept<T: Visitor>(visitor: T)
 ```

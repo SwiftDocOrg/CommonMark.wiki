@@ -170,6 +170,23 @@ Inserts an item to the list after a specified sibling.
 
 `true` if successful, otherwise `false`.
 
+### `replace(child:with:)`
+
+Replaces an item with the specified node.
+
+``` swift
+@discardableResult public func replace(child: Item, with replacement: Item) -> Bool
+```
+
+#### Parameters
+
+  - child: The item to replace.
+  - replacement: The item to replace the existing item.
+
+#### Returns
+
+`true` if successful, otherwise `false`.
+
 ### `remove(child:)`
 
 Removes an item from the list.

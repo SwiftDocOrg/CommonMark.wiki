@@ -120,6 +120,23 @@ Inserts a node to the list item's children after a specified sibling.
 
 `true` if successful, otherwise `false`.
 
+### `replace(child:with:)`
+
+Replaces a node with a specified node.
+
+``` swift
+@discardableResult public func replace(child: Node, with replacement: Node) -> Bool
+```
+
+#### Parameters
+
+  - child: The node to replace.
+  - replacement: The node to replace the existing node.
+
+#### Returns
+
+`true` if successful, otherwise `false`.
+
 ### `remove(child:)`
 
 Removes a node from the list item's children.

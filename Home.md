@@ -9,7 +9,7 @@
   - [Heading](./Heading):
     A heading.
   - [List](./List):
-    An ordered list.
+    A list.
   - [List.Kind](./List_Kind)
   - [List.Delimiter](./List_Delimiter)
   - [List.Item](./List_Item)

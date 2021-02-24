@@ -1,6 +1,6 @@
 # List
 
-An ordered list.
+A list.
 
 ``` swift
 public final class List: Node
